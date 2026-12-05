@@ -51,6 +51,12 @@ This installs the skill for the agents you pick. It doesn't add the connection: 
 
 Kiro and other agents that sign in through the browser take the skill the same way, and the server in their own MCP settings.
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=margin&config=%7B%22url%22%3A%22https%3A%2F%2Fmargin.design%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+Then sign in to Margin when Kiro asks.
+
 ### Claude, ChatGPT and other chat apps
 
 Add Margin as a connector by its address, `https://margin.design/mcp`. Each app's steps are at [margin.design/mcp-clients](https://margin.design/mcp-clients).

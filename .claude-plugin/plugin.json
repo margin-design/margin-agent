@@ -1,0 +1,27 @@
+{
+  "name": "margin",
+  "displayName": "Margin",
+  "version": "0.1.0",
+  "description": "Watch your AI design pages, slides and posts live, in your brand. Edit them or pin a note to revise.",
+  "author": {
+    "name": "Epicenter Loop LLC",
+    "email": "support@margin.design",
+    "url": "https://margin.design"
+  },
+  "homepage": "https://margin.design",
+  "repository": "https://github.com/margin-design/margin-agent",
+  "license": "Apache-2.0",
+  "keywords": [
+    "design",
+    "canvas",
+    "collaboration",
+    "brand",
+    "social media",
+    "mcp"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://margin.design/claude-code",
+  "supportUrl": "https://margin.design/contact",
+  "privacyPolicyUrl": "https://margin.design/privacy",
+  "termsOfServiceUrl": "https://margin.design/terms"
+}

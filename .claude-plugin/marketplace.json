@@ -1,0 +1,15 @@
+{
+  "name": "margin-agent",
+  "owner": {
+    "name": "Epicenter Loop LLC",
+    "email": "support@margin.design"
+  },
+  "description": "The design canvas where your AI agent works with your team.",
+  "plugins": [
+    {
+      "name": "margin",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}

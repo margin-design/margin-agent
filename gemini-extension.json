@@ -1,0 +1,14 @@
+{
+  "name": "margin",
+  "version": "0.1.0",
+  "description": "Watch your AI design pages, slides and posts live, in your brand. Edit them or pin a note to revise.",
+  "mcpServers": {
+    "margin": {
+      "url": "https://margin.design/mcp",
+      "type": "http",
+      "oauth": {
+        "enabled": true
+      }
+    }
+  }
+}

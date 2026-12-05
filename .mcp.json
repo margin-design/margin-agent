@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "margin": {
+      "type": "http",
+      "url": "https://margin.design/mcp",
+      "placement": "server"
+    }
+  }
+}
